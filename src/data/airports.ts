@@ -379,7 +379,7 @@ export const AIRPORTS: AirportBrand[] = [
       '定位全程 IPLC 物理专线并支持 VLESS、Trojan 与 Hysteria 2 新协议，参考资料标注 120+ 节点、1x 倍率，提供 ¥18/月入门档至 ¥680/月独享专线。',
     description:
       '光年梯（Lightyear）在协议覆盖上较为现代，公开资料支持 VLESS、Trojan 以及基于 QUIC 的 Hysteria 2，适合使用 Mihomo（Clash Verge Rev）或 sing-box 等现代客户端的用户。套餐体系包含 110GB–900GB 四档常规月/年付、¥89/年（50GB/月）限时年付以及面向高要求用户的 ¥680/月独享私人专线节点。',
-    officialRegisterUrl: 'https://gnt001.gntvipaff.cc/#/?code==5bgItxnH',
+    officialRegisterUrl: 'https://gnt001.gntvipaff.cc/#/?code=5bgItxnH',
     registrationCode: '5bgItxnH',
     couponCode: 'GNT80',
     couponNote: '参考优惠码 GNT80（参考资料标注 8 折，请以官网结算页面实时核对为准）',
